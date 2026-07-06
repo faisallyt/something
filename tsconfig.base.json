@@ -1,0 +1,16 @@
+{
+    "compilerOptions": {
+        "target":"Es2025",
+        "module":"NodeNext",
+        "moduleResolution": "NodeNext",
+
+
+        "strict": true,
+        "noUncheckedIndexedAccess": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+
+        "forceConsistentCasingInFileNames": true
+
+    }
+}
